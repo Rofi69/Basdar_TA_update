@@ -1,0 +1,88 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="9EF0798A-0EDF-A8A5-251B-C87412FD5A1B" name="Card_payment">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>DC12CC36-BC8C-7709-1518-C1D2D3287462</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Card_id" id="4582CA5C-9065-4F2B-9772-C49EE1154D3F">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>D0452A66-D544-ADC7-05DA-01BF7C09CEDE</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Approval_code" id="C883D00D-D6DD-59F5-6A62-CB4756B3316A">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>1C92FDBE-4305-878B-7C4C-505649230674</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Sales_transaction_Transaction_id" id="40D7A5E4-BE1A-1D53-7BD1-8E5BCDCD73F6">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Transaksi unik untuk setiap struk dan tidak mungkin diubah.]]></comment>
+<generatorID>DD4A8A96-8A6A-D464-9950-86E9E3350860</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A3A39097-70EB-6B79-F779-43BF2257CB30" referredColumn="247BA97C-BDDD-E633-D7A1-366DF1CFB555"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="79292E46-00E3-9556-441D-DBD3137F74DC" name="Card_payment_PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>6C476666-667D-FF82-69EB-FDB850672ED2</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4582CA5C-9065-4F2B-9772-C49EE1154D3F"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="7A4F35F0-D244-96C3-61F3-B0A200B34A6F" name="Card_payment__IDX">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>37333D8D-D300-30A6-8DF5-EDE85DB1C004</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="40D7A5E4-BE1A-1D53-7BD1-8E5BCDCD73F6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="C94E6C30-291C-21F0-CF6D-B6B077F3F3E9" name="Card_payment_Sales_transaction_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>37333D8D-D300-30A6-8DF5-EDE85DB1C004</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="40D7A5E4-BE1A-1D53-7BD1-8E5BCDCD73F6"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

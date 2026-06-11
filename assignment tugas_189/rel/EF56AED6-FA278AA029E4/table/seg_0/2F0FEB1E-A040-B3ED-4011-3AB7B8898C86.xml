@@ -1,0 +1,105 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2F0FEB1E-A040-B3ED-4011-3AB7B8898C86" name="Prescription_item">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>666D9A99-63CD-3A0C-D57D-A1E7EB0C60A1</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Item_id" id="F675EB59-0815-6916-5F28-8CF6517BDD20">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>E0F2020B-6F1A-60E7-42D5-2203A6DBD9B4</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Qty" id="6B293BAB-929D-D2B6-9FB5-6C1537D497B8">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>A2165C49-7CBD-1F14-D881-162B22218E13</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Prescription_Presciption_id" id="80D1C031-024A-E89F-6BBA-B48ED57ACFB0">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Resep unik dan permanen untuk satu lembar resep.]]></comment>
+<generatorID>06583039-CDA1-00D0-B4B8-8D2651690E99</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="5574AB48-588A-5E9D-5D4B-FB7137B8BCC4" referredColumn="71864FFC-7A5D-CBE4-5C13-51C51F3A4116"/>
+</associations>
+</Column>
+<Column name="Medicine_Medicine_id" id="4960713E-F5D8-50E8-EB1F-C608322D7EC0">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Obat adalah kunci unik yang tidak boleh diganti setelah didaftarkan.]]></comment>
+<generatorID>B734AA73-BE00-5D65-5163-9022001279B6</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="855EC77D-F297-D3CD-6266-BC22F9DCF8B2" referredColumn="FEC13C86-2ACD-8700-8217-27C7672E25B2"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="234CE938-6DDC-AB18-1DAA-E6810FD1A42C" name="Prescription_item_PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>8E9E9D5A-2CEF-9320-A16C-035524A4D90B</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F675EB59-0815-6916-5F28-8CF6517BDD20"/>
+<colUsage columnID="80D1C031-024A-E89F-6BBA-B48ED57ACFB0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="0DD2BC64-C803-1913-3AC5-31C780713E5A" name="Prescription_item_Prescription_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>3B4840DD-15E6-E9A9-2A4A-537CFAFF34EB</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="80D1C031-024A-E89F-6BBA-B48ED57ACFB0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E8F5D29B-D121-6DD1-1623-A91DABE5771F" name="Prescription_item_Medicine_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>437D740D-6488-9125-6D7E-574FEE8D2486</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4960713E-F5D8-50E8-EB1F-C608322D7EC0"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

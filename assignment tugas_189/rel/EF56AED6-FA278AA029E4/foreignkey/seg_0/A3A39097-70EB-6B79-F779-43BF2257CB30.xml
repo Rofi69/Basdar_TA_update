@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="A3A39097-70EB-6B79-F779-43BF2257CB30" containerWithKeyObject="9EF0798A-0EDF-A8A5-251B-C87412FD5A1B" localFKIndex="C94E6C30-291C-21F0-CF6D-B6B077F3F3E9" name="Card_payment_Sales_transaction_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>37333D8D-D300-30A6-8DF5-EDE85DB1C004</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<referredTableLongName>Sales_transaction</referredTableLongName>
+<arc>4EB0434D-A404-8E33-6D85-581BB1A3EDC8</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>5C06B557-504C-D3BD-6961-2770E454EE59</referredTableID>
+<keyObject>E0024862-BF80-6923-8E9D-08073AB54C5B</keyObject>
+<referredKeyID>E0024862-BF80-6923-8E9D-08073AB54C5B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>Transaction_id</refColNames>
+<transferable>false</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

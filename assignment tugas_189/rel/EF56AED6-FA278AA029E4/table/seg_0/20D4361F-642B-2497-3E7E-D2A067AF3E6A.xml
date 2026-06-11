@@ -1,0 +1,177 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="20D4361F-642B-2497-3E7E-D2A067AF3E6A" name="Prescription">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>F06B245B-8907-331F-5CAD-7DAAC15F5E15</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="Presciption_id" id="71864FFC-7A5D-CBE4-5C13-51C51F3A4116">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Resep unik dan permanen untuk satu lembar resep.]]></comment>
+<generatorID>F8F498FA-71EA-5328-1442-16609468FEC7</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Date_issued" id="C00F2ABB-84DD-90ED-C077-334754285413">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: Tanggal resep dikeluarkan adalah rekam medis historis yang tidak akan berubah.]]></comment>
+<generatorID>37A73904-41BF-5677-C740-94297377B8CE</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Usage_note" id="A9874EAF-977D-2B11-BA27-B27C8F396759">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: Catatan aturan pakai dari dokter adalah instruksi medis yang tetap untuk resep tersebut.]]></comment>
+<generatorID>423E3274-6546-F38A-3E04-AA7BE0988116</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>255 BYTE</dataTypeSize>
+<ownDataTypeParameters>255 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Redeem_status" id="FB8E6DD0-F129-D007-7BB8-74C9FFE3FE9E">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Volatile (V).
+Alasan: Status resep akan berubah seiring berjalannya proses (misal dari "Belum Ditebus" menjadi "Sudah Ditebus").]]></comment>
+<generatorID>2B5C9DED-243B-0F2D-3A8C-B0C8A03AA8F0</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50 BYTE</dataTypeSize>
+<ownDataTypeParameters>50 BYTE,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="Patient_Patient_id" id="030C9D1E-CC55-4D4F-4970-E4C687FC78FB">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Pasien adalah nomor rekam medis unik yang permanen.]]></comment>
+<generatorID>AC2B7D38-7AF2-8E7E-00CB-FCFB6CD29074</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A2B0138F-E4D4-5458-6D87-081D4C018AFA" referredColumn="66FFF386-E704-D6F2-9227-9F40E0C446AF"/>
+</associations>
+</Column>
+<Column name="Sales_transaction_Transaction_id" id="4C73052C-010A-DC50-90EB-E189912CF8CB">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Transaksi unik untuk setiap struk dan tidak mungkin diubah.]]></comment>
+<generatorID>C27B15E9-D4BC-2217-D56E-BCB024D6379A</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="3105F543-D012-B37F-79DB-4898594BB107" referredColumn="247BA97C-BDDD-E633-D7A1-366DF1CFB555"/>
+</associations>
+</Column>
+<Column name="Doctor_Doctor_id" id="7D3741E3-1CC9-439A-9C12-68534E92EEDE">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<comment><![CDATA[Klasifikasi: Non-Volatile (NV).
+Alasan: ID Dokter adalah kunci unik pendaftaran di sistem dan bersifat permanen.]]></comment>
+<generatorID>64F401FF-C9C6-E869-5FFC-D756B28133A3</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="D48B8921-6D4E-9069-E0EF-320082E97458" referredColumn="7BEC0C3D-AC0D-2060-1570-188AE4861F31"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="D5E19208-0D8A-7512-84D8-B8E952967783" name="Prescription_PK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>C1DF8114-C26A-5767-122E-3665A8CD516B</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="71864FFC-7A5D-CBE4-5C13-51C51F3A4116"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FEC06E4F-02F4-FADF-FA49-24D6355CEDD5" name="Prescription__IDX">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Unique Plain Index</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<relationGeneratorID>3F5C5C87-E1A2-12E6-FC86-B3F4FC43A19F</relationGeneratorID>
+<indexColumnUsage>
+<colUsage columnID="4C73052C-010A-DC50-90EB-E189912CF8CB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="4F7F7DBF-8B9C-D6A1-719B-23511F1F9CBC" name="Prescription_Patient_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>847D8FA5-2DEE-90A4-58D6-ABEF9BA7A807</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="030C9D1E-CC55-4D4F-4970-E4C687FC78FB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D214E57B-43C8-9429-3ADE-A80E4A8E9170" name="Prescription_Doctor_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>A8C11C97-3557-B818-DEC5-9DB262B2F193</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="7D3741E3-1CC9-439A-9C12-68534E92EEDE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2F6AADEC-6858-CACB-9EA7-5898572556AB" name="Prescription_Sales_transaction_FK">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<generatorID>3F5C5C87-E1A2-12E6-FC86-B3F4FC43A19F</generatorID>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4C73052C-010A-DC50-90EB-E189912CF8CB"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

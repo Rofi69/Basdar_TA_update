@@ -1,0 +1,13 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="DF771A2C-F308-BE2F-A3D5-94F025B0FE18" name="FKArc_5">
+<createdBy>Syakhish</createdBy>
+<createdTime>2026-06-04 13:21:19 UTC</createdTime>
+<ownerDesignName>assignment tugas_189</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>8E152EC9-C06C-C471-CB85-CB06A3E6D094</table>
+<fkeys>
+<fkeyID>1B4E4444-8A40-F5D0-3D50-45E139C764DC</fkeyID>
+<fkeyID>FA1C7A25-3DCA-AA28-0EBE-20E0AD8145D7</fkeyID>
+</fkeys>
+</FKArc>
